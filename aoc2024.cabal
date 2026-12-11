@@ -650,3 +650,24 @@ executable 26day1
         lens
     hs-source-dirs: aoc2026/
     default-language: GHC2024
+
+executable 26day2
+    import: warnings
+    main-is: Day2.hs
+    build-depends:
+        containers,
+        base,
+        aoc2024,
+        mtl,
+        array,
+        unordered-containers,
+        deepseq,
+        ghc,
+        vector,
+        hashable,
+        hashtables,
+        lens,
+        enummapset
+    hs-source-dirs: aoc2026/
+    default-language: GHC2024
+
