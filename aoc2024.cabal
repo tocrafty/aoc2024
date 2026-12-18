@@ -751,3 +751,25 @@ executable 26day6
         transformers
     hs-source-dirs: aoc2026/
     default-language: GHC2024
+
+executable 26day7
+    import: warnings
+    main-is: Day7.hs
+    build-depends:
+        containers,
+        base,
+        aoc2024,
+        mtl,
+        array,
+        unordered-containers,
+        deepseq,
+        ghc,
+        vector,
+        hashable,
+        hashtables,
+        lens,
+        enummapset,
+        transformers,
+        primitive
+    hs-source-dirs: aoc2026/
+    default-language: GHC2024

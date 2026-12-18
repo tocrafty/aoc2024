@@ -52,3 +52,6 @@ notEof = Parser $ get >>= \case [] -> empty
 
 str :: String -> Parser ()
 str s = sequence_ $ char <$> s
+
+word :: Parser [Char]
+word = some $ expectChar (not . (`elem` [' ', '\n']))
